@@ -3,9 +3,12 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
+ "scripts": {
+ "server": "cd server && node index.js",
+ "client": "cd client && npm run dev",
+ "dev": "concurrently \"npm run server\" \"npm run client\""
+},
+
   "repository": {
     "type": "git",
     "url": "git+https://github.com/cappenz/full-stack-p3.git"
